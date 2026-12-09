@@ -2,12 +2,12 @@
 
 A *platform* is a source of tips, usually a webcam streaming site.
 
-## Interface
+## =Interface
 
 ```python
 class Platform(Plugin):
     def stream(self) -> AsyncIterator[TipEvent]: ...   # abstract, usually an async generator
-    def describe(self) -> str: ...                     # safe display name, default: self.name
+      def describe(self) -> str: ...                     # safe display name, default: self.name
 ```
 
 Contract:
